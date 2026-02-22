@@ -1,7 +1,7 @@
 {
-  "name": "ai-factory-extension-mcp-template",
+  "name": "ai-factory-extension-playwright-mcp",
   "version": "1.0.0",
-  "description": "Template: hello MCP server inside ai-factory extension",
+  "description": "Playwright MCP server as an ai-factory extension",
   "mcpServers": [
     {
       "key": "playwright",
